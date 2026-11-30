@@ -8,6 +8,9 @@ test("returns January for 1", () => {
 test("returns March for 3", () => {
     assert.strictEqual(getMonth(3),"March");
 });
-test("returns Invalid Input! for 13", () => {
-    assert.strictEqual(getMonth(13),"Invalid Input!");
+test("returns April for 4", () => {
+    assert.strictEqual(getMonth(4),"April");
+});
+test("returns Invalid Input! for 20", () => {
+    assert.strictEqual(getMonth(20),"Invalid Input!");
 });
