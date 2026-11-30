@@ -20,5 +20,8 @@ function getMonth(number){
         return "Invalid Input!"
     }
 }
-
+console.log(`The first month is: ${getMonth(1)}`);
+console.log(`The third month is: ${getMonth(3)}`);
+console.log(`The fourth month is: ${getMonth(4)}`);
+// console.log(`The twentieth month is: ${getMonth(20)}`);              //INVALID INPUT!
 module.exports = getMonth;
